@@ -1,0 +1,10 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+
+# 运行时生成文件
+learn_progress.txt
+demo_data.txt
+demo_data.bin
+demo_contact.bin
